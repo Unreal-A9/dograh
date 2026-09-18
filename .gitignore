@@ -3,7 +3,6 @@ __pycache__
 # Environment files. Glob rather than exact names, so variants like
 # .env.prod.server or .env.local are covered too. Only the committed
 # *.example templates are exempt.
-.env*
 !.env.example
 !.env.test.example
 !*.env.example
@@ -31,3 +30,4 @@ node_modules/
 .superpowers/
 docs/superpowers/
 .gstack/
+config.bat
